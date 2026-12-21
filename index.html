@@ -1,0 +1,631 @@
+<h1></h1>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+<title>Mohana | The Art of Becoming</title>
+
+<link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    scroll-behavior: smooth;
+}
+
+:root {
+    --green: #263f32;
+    --sage: #a6b69b;
+    --cream: #f5f2e9;
+    --white: #fffef9;
+    --orange: #cb805c;
+    --muted: #777c70;
+}
+
+body {
+    background: var(--cream);
+    color: var(--green);
+    font-family: 'DM Sans', sans-serif;
+}
+
+nav {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 25px 8%;
+    border-bottom: 1px solid #263f3220;
+}
+
+.logo {
+    font-family: 'Playfair Display';
+    font-size: 28px;
+    font-weight: bold;
+}
+
+.logo span {
+    color: var(--orange);
+}
+
+nav a {
+    color: var(--green);
+    text-decoration: none;
+    margin-left: 25px;
+    font-size: 13px;
+}
+
+nav a:hover {
+    color: var(--orange);
+}
+
+.hero {
+    min-height: 88vh;
+    display: flex;
+    align-items: center;
+    padding: 80px 10%;
+    position: relative;
+    overflow: hidden;
+}
+
+.hero-content {
+    max-width: 750px;
+    z-index: 1;
+}
+
+.eyebrow {
+    color: var(--orange);
+    letter-spacing: 4px;
+    font-size: 11px;
+    font-weight: bold;
+}
+
+.hero h1 {
+    font-family: 'Playfair Display', serif;
+    font-size: clamp(65px, 10vw, 115px);
+    line-height: 1.08;
+    margin: 25px 0;
+    font-weight: 500;
+}
+
+.hero h1 em {
+    color: var(--orange);
+    font-weight: 500;
+}
+
+.hero p {
+    color: var(--muted);
+    line-height: 2;
+    max-width: 510px;
+    font-size: 15px;
+}
+
+.hero-decoration {
+    position: absolute;
+    right: 8%;
+    top: 23%;
+    width: 260px;
+    height: 330px;
+    background: var(--sage);
+    border-radius: 150px 150px 20px 20px;
+    opacity: .55;
+    transform: rotate(8deg);
+}
+
+.hero-decoration::before {
+    content: "✳";
+    position: absolute;
+    font-size: 170px;
+    color: var(--green);
+    top: 60px;
+    left: 48px;
+    opacity: .7;
+}
+
+.hero-decoration::after {
+    content: "GROW • LEARN • CREATE";
+    position: absolute;
+    bottom: 25px;
+    left: 35px;
+    font-size: 10px;
+    letter-spacing: 3px;
+}
+
+.button {
+    display: inline-block;
+    background: var(--green);
+    color: white;
+    padding: 15px 28px;
+    text-decoration: none;
+    border-radius: 3px;
+    margin-top: 30px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.button:hover {
+    background: var(--orange);
+    transform: translateY(-4px);
+}
+
+section {
+    padding: 95px 10%;
+}
+
+.heading {
+    font-family: 'Playfair Display';
+    font-size: 49px;
+    font-weight: 500;
+    margin-bottom: 35px;
+}
+
+.heading em {
+    color: var(--orange);
+}
+
+.about {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 55px;
+    align-items: center;
+}
+
+.about-text {
+    color: var(--muted);
+    font-size: 15px;
+    line-height: 2.1;
+}
+
+.quote {
+    background: var(--green);
+    color: var(--cream);
+    padding: 45px;
+    border-radius: 4px;
+}
+
+.quote h2 {
+    font-family: 'Playfair Display';
+    font-size: 35px;
+    font-weight: 500;
+    line-height: 1.5;
+}
+
+.quote span {
+    color: #d69b79;
+}
+
+.quote p {
+    margin-top: 20px;
+    color: #c6cabb;
+    font-size: 12px;
+    letter-spacing: 2px;
+}
+
+.skills-section {
+    background: #e8e9dc;
+}
+
+.skills {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 13px;
+}
+
+.skill {
+    border: 1px solid #8b9b82;
+    padding: 14px 23px;
+    border-radius: 30px;
+    font-size: 13px;
+    transition: .3s;
+}
+
+.skill:hover {
+    background: var(--green);
+    color: white;
+    transform: translateY(-4px);
+}
+
+.skill-note {
+    color: var(--muted);
+    font-size: 12px;
+    margin-top: 25px;
+}
+
+.journey {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.journey-card {
+    padding: 35px;
+    background: var(--white);
+    border: 1px solid #263f3215;
+    transition: .3s;
+}
+
+.journey-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px #263f3210;
+}
+
+.journey-card small {
+    color: var(--orange);
+    letter-spacing: 3px;
+    font-size: 10px;
+}
+
+.journey-card h3 {
+    font-family: 'Playfair Display';
+    font-size: 29px;
+    margin: 18px 0;
+}
+
+.journey-card p {
+    color: var(--muted);
+    font-size: 14px;
+    line-height: 1.9;
+}
+
+.achievement-section {
+    background: var(--green);
+    color: var(--cream);
+}
+
+.achievement-section .heading em {
+    color: #d69b79;
+}
+
+.achievement-grid {
+    display: grid;
+    grid-template-columns: repeat(3,1fr);
+    gap: 20px;
+}
+
+.achievement {
+    border-top: 1px solid #ffffff45;
+    padding: 25px 10px;
+}
+
+.achievement h2 {
+    font-family: 'Playfair Display';
+    font-size: 45px;
+    color: #d69b79;
+}
+
+.achievement p {
+    color: #d2d5ca;
+    font-size: 13px;
+    line-height: 1.8;
+    margin-top: 10px;
+}
+
+.creative {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: center;
+}
+
+.pinterest-card {
+    background: #d9dfcf;
+    padding: 45px;
+    text-align: center;
+    border-radius: 4px;
+}
+
+.pinterest-card h2 {
+    font-family: 'Playfair Display';
+    font-size: 70px;
+}
+
+.pinterest-card p {
+    color: var(--muted);
+    letter-spacing: 2px;
+    font-size: 11px;
+}
+
+.creative-text p {
+    color: var(--muted);
+    line-height: 2;
+    font-size: 14px;
+}
+
+.closing {
+    text-align: center;
+    background: #e8e9dc;
+    padding: 100px 15px;
+}
+
+.closing h2 {
+    font-family: 'Playfair Display';
+    font-size: clamp(40px,7vw,70px);
+    font-weight: 500;
+}
+
+.closing h2 em {
+    color: var(--orange);
+}
+
+.closing p {
+    color: var(--muted);
+    margin-top: 20px;
+}
+
+footer {
+    background: var(--green);
+    color: #d2d5ca;
+    text-align: center;
+    padding: 28px;
+    font-size: 12px;
+    letter-spacing: 1px;
+}
+
+@media(max-width:750px) {
+    nav {
+        padding: 20px 5%;
+    }
+
+    nav a {
+        margin-left: 9px;
+        font-size: 10px;
+    }
+
+    .hero {
+        padding: 75px 7%;
+    }
+
+    .hero-decoration {
+        opacity: .18;
+        right: -80px;
+    }
+
+    section {
+        padding: 70px 7%;
+    }
+
+    .about, .journey, .creative {
+        grid-template-columns: 1fr;
+    }
+
+    .achievement-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .heading {
+        font-size: 39px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<nav>
+    <div class="logo">Mohana<span>.</span></div>
+    <div>
+        <a href="#about">ABOUT</a>
+        <a href="#skills">SKILLS</a>
+        <a href="#journey">JOURNEY</a>
+        <a href="#contact">CONTACT</a>
+    </div>
+</nav>
+
+<!-- HERO -->
+
+<div class="hero">
+    <div class="hero-content">
+        <div class="eyebrow">A LITTLE BIT OF EVERYTHING ✳</div>
+
+        <h1>
+            The art of<br>
+            <em>becoming.</em>
+        </h1>
+
+        <p>
+            A curious mind, a creative heart and a determined spirit.
+            Exploring technology, celebrating creativity and building
+            a future filled with possibilities.
+        </p>
+
+        <a href="#about" class="button">DISCOVER MY WORLD ↗</a>
+    </div>
+
+    <div class="hero-decoration"></div>
+</div>
+
+<!-- ABOUT -->
+
+<section id="about">
+    <div class="heading">A story called <em>me.</em></div>
+
+    <div class="about">
+        <div class="about-text">
+            <p>
+                Hello! I'm Mohana, an Information Technology student
+                who loves discovering how the world works.
+            </p>
+            <br>
+            <p>
+                From programming and databases to networking and cloud
+                computing, I enjoy exploring the world of technology.
+                Beyond academics, I have a creative side that loves
+                aesthetics, visual inspiration and new ideas.
+            </p>
+            <br>
+            <p>
+                Sports have taught me the value of dedication,
+                consistency and confidence. I believe there is always
+                something new to learn and another dream to work towards.
+            </p>
+        </div>
+
+        <div class="quote">
+            <h2>
+                "I am not here to be perfect.
+                I am here to <span>become better.</span>"
+            </h2>
+            <p>MY PERSONAL PHILOSOPHY ✳</p>
+        </div>
+    </div>
+</section>
+
+<!-- SKILLS -->
+
+<section class="skills-section" id="skills">
+    <div class="heading">Curiosity is my <em>superpower.</em></div>
+
+    <div class="skills">
+        <div class="skill">C Programming</div>
+        <div class="skill">C++</div>
+        <div class="skill">Python</div>
+        <div class="skill">SQL</div>
+        <div class="skill">HTML</div>
+        <div class="skill">RDBMS</div>
+        <div class="skill">Networking</div>
+        <div class="skill">Cloud Computing</div>
+        <div class="skill">.NET Fundamentals</div>
+        <div class="skill">Creative Design</div>
+        <div class="skill">Digital Content</div>
+    </div>
+
+    <p class="skill-note">
+        Always learning. Always exploring. Always growing.
+    </p>
+</section>
+
+<!-- JOURNEY -->
+
+<section id="journey">
+    <div class="heading">Different sides, <em>one me.</em></div>
+
+    <div class="journey">
+
+        <div class="journey-card">
+            <small>01 — TECHNOLOGY</small>
+            <h3>The Tech Explorer.</h3>
+            <p>
+                Fascinated by programming, databases, websites,
+                servers and cloud technology. Every new concept
+                is another opportunity to grow.
+            </p>
+        </div>
+
+        <div class="journey-card">
+            <small>02 — ATHLETICS</small>
+            <h3>The Strong Mind.</h3>
+            <p>
+                My powerlifting journey has brought me district
+                and state medals, national-level participation
+                and a second-place finish at a Periyar University
+                competition.
+            </p>
+        </div>
+
+        <div class="journey-card">
+            <small>03 — CREATIVITY</small>
+            <h3>The Creative Soul.</h3>
+            <p>
+                I enjoy aesthetic inspiration, Pinterest boards,
+                product curation and turning simple ideas into
+                beautiful visual concepts.
+            </p>
+        </div>
+
+        <div class="journey-card">
+            <small>04 — PERSONAL GROWTH</small>
+            <h3>The Lifelong Learner.</h3>
+            <p>
+                Interested in learning new skills, improving
+                communication, gaining knowledge and creating
+                a more independent future.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- ACHIEVEMENTS -->
+
+<section class="achievement-section">
+    <div class="heading">Little milestones. <em>Big meaning.</em></div>
+
+    <div class="achievement-grid">
+
+        <div class="achievement">
+            <h2>02nd</h2>
+            <p>Place in Periyar University powerlifting competition.</p>
+        </div>
+
+        <div class="achievement">
+            <h2>13K+</h2>
+            <p>Pinterest views milestone through creative content.</p>
+        </div>
+
+        <div class="achievement">
+            <h2>03</h2>
+            <p>Levels of sporting experience: district, state and national participation.</p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CREATIVE SIDE -->
+
+<section>
+    <div class="heading">A creative corner <em>of mine.</em></div>
+
+    <div class="creative">
+
+        <div class="pinterest-card">
+            <h2>13K+</h2>
+            <p>VIEWS • IDEAS • INSPIRATION</p>
+            <br>
+            <h3 style="font-family:'Playfair Display';">
+                A little creativity goes a long way.
+            </h3>
+        </div>
+
+        <div class="creative-text">
+            <h2 style="font-family:'Playfair Display';
+            font-size:34px;margin-bottom:20px;">
+                Creating my own little world.
+            </h2>
+
+            <p>
+                I love exploring Pinterest, discovering beautiful
+                ideas and creating aesthetic collections.
+                Growing a digital presence has shown me that
+                creativity and consistency can take small ideas
+                a long way.
+            </p>
+        </div>
+
+    </div>
+</section>
+
+<!-- CLOSING -->
+
+<div class="closing" id="contact">
+    <h2>Still growing.<br><em>Still becoming.</em></h2>
+
+    <p>
+        This is not the final chapter.
+        It's just the beginning.
+    </p>
+
+    <a href="mailto:yourmail@example.com" class="button">
+        LET'S CONNECT ↗
+    </a>
+</div>
+
+<footer>
+    MADE WITH CURIOSITY & CREATIVITY ♡
+    <br><br>
+    © 2026 MOHANA
+</footer>
+
+</body>
+</html>
